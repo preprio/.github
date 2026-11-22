@@ -6,17 +6,17 @@ To begin using Prepr, you can find all the information you need in our [Docs](ht
 
 ## Next.js
 - Next.js Prepr Toolkit: [GitHub repository](https://github.com/preprio/prepr-toolkit)
-- Next.js Quick start guide: [GitHub repository](https://github.com/preprio/next-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/next-quick-start-guide) | [Stackblitz demo](https://stackblitz.com/edit/next-quick-start)
+- Next.js Quick start guide: [GitHub repository](https://github.com/preprio/next-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/next-quick-start-guide)
 - Complete guide to Next.js and Prepr Personalization: [GitHub repository](https://github.com/preprio/next-complete-starter) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/next-complete-guide)
 - [Standard Next.js Blog example](https://github.com/preprio/next.js-blog-example)
 
 ## Astro
 - Astro Prepr Toolkit: [GitHub repository](https://github.com/preprio/prepr-toolkit)
-- Astro Quick start guide: [GitHub repository](https://github.com/preprio/astro-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/astro-quick-start-guide) | [Stackblitz demo](https://stackblitz.com/edit/astro-quick-start)
+- Astro Quick start guide: [GitHub repository](https://github.com/preprio/astro-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/astro-quick-start-guide)
 
 ## Nuxt
 - Nuxt Prepr Toolkit: [GitHub repository](https://github.com/preprio/prepr-toolkit)
-- Nuxt Quick start guide: [GitHub repository](https://github.com/preprio/nuxt-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/nuxt-quick-start-guide)| [Stackblitz demo](https://stackblitz.com/edit/nuxt-quick-start)
+- Nuxt Quick start guide: [GitHub repository](https://github.com/preprio/nuxt-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/nuxt-quick-start-guide)
 - Complete guide to Nuxt and Prepr Personalization: [GitHub repository](https://github.com/preprio/nuxt-complete-starter) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/nuxt-complete-guide)
 
 ## Laravel
@@ -26,7 +26,7 @@ To begin using Prepr, you can find all the information you need in our [Docs](ht
 - Laravel REST API Provider: [GitHub repository](https://github.com/preprio/laravel-rest-sdk) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/laravel-rest-provider)
 
 ## Vue.js
-- Vue.js Quick start guide: [GitHub repository](https://github.com/preprio/vue-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/vue-quick-start-guide) | [Stackblitz demo](https://stackblitz.com/edit/vue-quick-start)
+- Vue.js Quick start guide: [GitHub repository](https://github.com/preprio/vue-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/vue-quick-start-guide)
 
 ## PHP
 - PHP Quick start guide: [GitHub repository](https://github.com/preprio/php-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/php-quick-start-guide)
@@ -35,6 +35,6 @@ To begin using Prepr, you can find all the information you need in our [Docs](ht
 
 ## Svelte
 - Svelte Prepr Toolkit: [GitHub repository](https://github.com/preprio/prepr-toolkit)
-- Svelete Quick start guide: [GitHub repository](https://github.com/preprio/svelte-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/svelte-quick-start-guide) | [Stackblitz demo](https://stackblitz.com/edit/svelte-quick-start)
+- Svelete Quick start guide: [GitHub repository](https://github.com/preprio/svelte-quick-start) | [Guide documentation](https://docs.prepr.io/connecting-front-end-apps/svelte-quick-start-guide)
 
 <img src="https://3f8neni5ytfp.b-cdn.net/4fb86f77-96b9-4933-95eb-ec9586a705f4.svg" align="right">
